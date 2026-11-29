@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"The key to immortality is first living a life worth remembering."</i></sub><br>
-    <b>— Bruce Lee</b>
+    <sub><i>"Comedy = tragedy + time."</i></sub><br>
+    <b>— Carol Burnett</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>28/11/2026</sub>
+  <sub>29/11/2026</sub>
 </p>
