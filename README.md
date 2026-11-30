@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Comedy = tragedy + time."</i></sub><br>
-    <b>— Carol Burnett</b>
+    <sub><i>"No matter what happens in life, never lose sight of who you are."</i></sub><br>
+    <b>— Yanni</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>29/11/2026</sub>
+  <sub>30/11/2026</sub>
 </p>
