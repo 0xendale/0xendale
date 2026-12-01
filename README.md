@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"No matter what happens in life, never lose sight of who you are."</i></sub><br>
-    <b>— Yanni</b>
+    <sub><i>"The joy of life comes from our encounters with new experiences."</i></sub><br>
+    <b>— Christopher McCandless</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>30/11/2026</sub>
+  <sub>01/12/2026</sub>
 </p>
