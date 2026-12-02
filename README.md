@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"The joy of life comes from our encounters with new experiences."</i></sub><br>
-    <b>— Christopher McCandless</b>
+    <sub><i>"Failure is an option here. If things are not failing, you are not innovating enough."</i></sub><br>
+    <b>— Elon Musk</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>01/12/2026</sub>
+  <sub>03/12/2026</sub>
 </p>
