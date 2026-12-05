@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"To be totally at leisure for one day is to be immortal for one day."</i></sub><br>
-    <b>— Chinese Proverb</b>
+    <sub><i>"Those who know, do. Those that understand, teach."</i></sub><br>
+    <b>— Aristotle</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>04/12/2026</sub>
+  <sub>05/12/2026</sub>
 </p>
