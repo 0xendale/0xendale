@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Those who know, do. Those that understand, teach."</i></sub><br>
-    <b>— Aristotle</b>
+    <sub><i>"Nothing you do is going to matter that much in the long run. Don't take yourself so seriously."</i></sub><br>
+    <b>— Naval Ravikant</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>05/12/2026</sub>
+  <sub>06/12/2026</sub>
 </p>
