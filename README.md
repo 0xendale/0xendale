@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Nothing you do is going to matter that much in the long run. Don't take yourself so seriously."</i></sub><br>
-    <b>— Naval Ravikant</b>
+    <sub><i>"A clear conscience never fears midnight knocking."</i></sub><br>
+    <b>— Chinese Proverb</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>06/12/2026</sub>
+  <sub>07/12/2026</sub>
 </p>
