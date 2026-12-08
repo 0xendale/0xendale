@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"A clear conscience never fears midnight knocking."</i></sub><br>
-    <b>— Chinese Proverb</b>
+    <sub><i>"True knowledge exists in knowing that you know nothing."</i></sub><br>
+    <b>— Socrates</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>07/12/2026</sub>
+  <sub>08/12/2026</sub>
 </p>
