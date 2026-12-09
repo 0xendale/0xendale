@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"True knowledge exists in knowing that you know nothing."</i></sub><br>
-    <b>— Socrates</b>
+    <sub><i>"I have never let my schooling interfere with my education."</i></sub><br>
+    <b>— Mark Twain</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>08/12/2026</sub>
+  <sub>09/12/2026</sub>
 </p>
