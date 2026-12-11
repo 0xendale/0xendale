@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Happiness is the meaning and the purpose of life, the whole aim and end of human existence."</i></sub><br>
-    <b>— Aristotle</b>
+    <sub><i>"Watch your character; it becomes your destiny."</i></sub><br>
+    <b>— Tibetan Proverb</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>10/12/2026</sub>
+  <sub>11/12/2026</sub>
 </p>
