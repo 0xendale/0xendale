@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Watch your character; it becomes your destiny."</i></sub><br>
-    <b>— Tibetan Proverb</b>
+    <sub><i>"To earn more you must learn more."</i></sub><br>
+    <b>— Brian Tracy</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>11/12/2026</sub>
+  <sub>12/12/2026</sub>
 </p>
