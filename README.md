@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"To earn more you must learn more."</i></sub><br>
-    <b>— Brian Tracy</b>
+    <sub><i>"For your life to be great, your faith must be bigger than your fear."</i></sub><br>
+    <b>— Robin Sharma</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>12/12/2026</sub>
+  <sub>13/12/2026</sub>
 </p>
