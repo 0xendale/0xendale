@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"For your life to be great, your faith must be bigger than your fear."</i></sub><br>
-    <b>— Robin Sharma</b>
+    <sub><i>"Love is the expression of one's values."</i></sub><br>
+    <b>— Ayn Rand</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>13/12/2026</sub>
+  <sub>14/12/2026</sub>
 </p>
