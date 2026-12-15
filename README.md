@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Love is the expression of one's values."</i></sub><br>
-    <b>— Ayn Rand</b>
+    <sub><i>"Curiosity is the most powerful thing you own."</i></sub><br>
+    <b>— James Cameron</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>14/12/2026</sub>
+  <sub>16/12/2026</sub>
 </p>
