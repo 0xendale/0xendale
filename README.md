@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Curiosity is the most powerful thing you own."</i></sub><br>
-    <b>— James Cameron</b>
+    <sub><i>"Cherish forever what makes you unique, cuz you're really a yawn if it goes."</i></sub><br>
+    <b>— Bette Midler</b>
   </p>
 </div>
 
