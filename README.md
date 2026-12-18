@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"It's good to learn from your mistakes. It's better to learn from other people's mistakes."</i></sub><br>
-    <b>— Warren Buffett</b>
+    <sub><i>"Always focus on the front windshield and not the rear view mirror."</i></sub><br>
+    <b>— Colin Powell</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>17/12/2026</sub>
+  <sub>18/12/2026</sub>
 </p>
