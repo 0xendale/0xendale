@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Always focus on the front windshield and not the rear view mirror."</i></sub><br>
-    <b>— Colin Powell</b>
+    <sub><i>"The fewer the words, the better the prayer."</i></sub><br>
+    <b>— Martin Luther</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>18/12/2026</sub>
+  <sub>19/12/2026</sub>
 </p>
