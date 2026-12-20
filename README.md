@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"The fewer the words, the better the prayer."</i></sub><br>
-    <b>— Martin Luther</b>
+    <sub><i>"Don't watch the clock; do what it does. Keep going."</i></sub><br>
+    <b>— Colin R. Davis</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>19/12/2026</sub>
+  <sub>20/12/2026</sub>
 </p>
