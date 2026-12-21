@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Don't watch the clock; do what it does. Keep going."</i></sub><br>
-    <b>— Colin R. Davis</b>
+    <sub><i>"The first step is to establish that something is possible; then probability will occur."</i></sub><br>
+    <b>— Elon Musk</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>20/12/2026</sub>
+  <sub>21/12/2026</sub>
 </p>
