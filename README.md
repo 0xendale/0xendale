@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"You can only lose something that you have, but you cannot lose something that you are."</i></sub><br>
-    <b>— Eckhart Tolle</b>
+    <sub><i>"There is no one giant step that does it. It's a lot of little steps."</i></sub><br>
+    <b>— Peter A. Cohen</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>22/12/2026</sub>
+  <sub>23/12/2026</sub>
 </p>
