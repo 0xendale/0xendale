@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"There is no one giant step that does it. It's a lot of little steps."</i></sub><br>
-    <b>— Peter A. Cohen</b>
+    <sub><i>"Time is more valuable than money. You can get more money, but you cannot get more time."</i></sub><br>
+    <b>— Jim Rohn</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>23/12/2026</sub>
+  <sub>24/12/2026</sub>
 </p>
