@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Time is more valuable than money. You can get more money, but you cannot get more time."</i></sub><br>
-    <b>— Jim Rohn</b>
+    <sub><i>"Life is the art of drawing sufficient conclusions from insufficient premises."</i></sub><br>
+    <b>— Samuel Butler</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>24/12/2026</sub>
+  <sub>25/12/2026</sub>
 </p>
