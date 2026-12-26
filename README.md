@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Life is the art of drawing sufficient conclusions from insufficient premises."</i></sub><br>
-    <b>— Samuel Butler</b>
+    <sub><i>"Keep your dreams, you never know when you might need them."</i></sub><br>
+    <b>— Carlos Ruiz Zafon</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>25/12/2026</sub>
+  <sub>26/12/2026</sub>
 </p>
