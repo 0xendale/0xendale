@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Keep your dreams, you never know when you might need them."</i></sub><br>
-    <b>— Carlos Ruiz Zafon</b>
+    <sub><i>"Remember to look up at the stars and not down at your feet."</i></sub><br>
+    <b>— Stephen Hawking</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>26/12/2026</sub>
+  <sub>27/12/2026</sub>
 </p>
