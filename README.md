@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Remember to look up at the stars and not down at your feet."</i></sub><br>
-    <b>— Stephen Hawking</b>
+    <sub><i>"Not all readers are leaders, but all leaders are readers."</i></sub><br>
+    <b>— Harry S. Truman</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>27/12/2026</sub>
+  <sub>28/12/2026</sub>
 </p>
