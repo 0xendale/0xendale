@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Not all readers are leaders, but all leaders are readers."</i></sub><br>
-    <b>— Harry S. Truman</b>
+    <sub><i>"Whatever your mind can conceive and believe, it can achieve."</i></sub><br>
+    <b>— Napoleon Hill</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>28/12/2026</sub>
+  <sub>29/12/2026</sub>
 </p>
