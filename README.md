@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Whatever your mind can conceive and believe, it can achieve."</i></sub><br>
-    <b>— Napoleon Hill</b>
+    <sub><i>"Truth is exact correspondence with reality."</i></sub><br>
+    <b>— Paramahansa Yogananda</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>29/12/2026</sub>
+  <sub>30/12/2026</sub>
 </p>
