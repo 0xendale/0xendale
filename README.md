@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"Truth is exact correspondence with reality."</i></sub><br>
-    <b>— Paramahansa Yogananda</b>
+    <sub><i>"He who leaves the game wins it."</i></sub><br>
+    <b>— Nicolas Chamfort</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>30/12/2026</sub>
+  <sub>31/12/2026</sub>
 </p>
