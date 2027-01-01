@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"He who leaves the game wins it."</i></sub><br>
-    <b>— Nicolas Chamfort</b>
+    <sub><i>"You will face many defeats in life, but never let yourself be defeated."</i></sub><br>
+    <b>— Maya Angelou</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>31/12/2026</sub>
+  <sub>01/01/2027</sub>
 </p>
