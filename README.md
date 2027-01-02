@@ -29,8 +29,8 @@
 <div align="center">
   <img src="https://img.icons8.com/ios-filled/16/737373/quote-left.png" />
   <p>
-    <sub><i>"You will face many defeats in life, but never let yourself be defeated."</i></sub><br>
-    <b>— Maya Angelou</b>
+    <sub><i>"Boldness makes even the smallest animal dangerous."</i></sub><br>
+    <b>— Robert Greene</b>
   </p>
 </div>
 
@@ -38,5 +38,5 @@
 
 ---
 <p align="right">
-  <sub>01/01/2027</sub>
+  <sub>02/01/2027</sub>
 </p>
